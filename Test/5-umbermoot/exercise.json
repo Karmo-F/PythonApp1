@@ -1,0 +1,58 @@
+{
+  "number": 5,
+  "title": "Ümbermõõt",
+  "language": "Python",
+  "intro": "  Kirjuta funktsioon `perimeter`, millel on kolm parameetrit: `shape`, `a` ja\n  `b`. Kui `shape` on \"ruut\", tagastab ta 4 korda `a`. Kui see on \"ristkülik\",\n  tagastab ta 2 korda (`a` pluss `b`). Muu kujundi korral tagastab ta 0.\n  Testid kutsuvad funktsiooni ise välja, aga proovimiseks võid seda ka ise\n  teha. Näiteks `perimeter(\"ristkülik\", 2, 5)` peab andma 14.\n\n  shape                   \"ruut\" või \"ristkülik\" (string)\n  a                       esimene külg (arv)\n  b                       teine külg (ruudu puhul seda ei kasutata) (arv)\n  perimeter(shape, a, b)  funktsioon, mille sa kirjutad, tagastab ümbermõõdu (väljund)",
+  "tests": [
+    {
+      "given": [],
+      "call": "perimeter(\"ruut\", 3, 0)",
+      "expected": [
+        {
+          "name": null,
+          "value": "12"
+        }
+      ]
+    },
+    {
+      "given": [],
+      "call": "perimeter(\"ristkülik\", 2, 5)",
+      "expected": [
+        {
+          "name": null,
+          "value": "14"
+        }
+      ]
+    },
+    {
+      "given": [],
+      "call": "perimeter(\"ristkülik\", 1, 1)",
+      "expected": [
+        {
+          "name": null,
+          "value": "4"
+        }
+      ]
+    },
+    {
+      "given": [],
+      "call": "perimeter(\"kolmnurk\", 3, 4)",
+      "expected": [
+        {
+          "name": null,
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "given": [],
+      "call": "perimeter(\"ruut\", 0, 0)",
+      "expected": [
+        {
+          "name": null,
+          "value": "0"
+        }
+      ]
+    }
+  ]
+}

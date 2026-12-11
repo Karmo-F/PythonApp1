@@ -1,0 +1,92 @@
+{
+  "number": 4,
+  "title": "Pakasepäevad",
+  "language": "Python",
+  "intro": "  Sa panid talvel kirja iga päeva temperatuuri. Kõigepealt küsi, mitu päeva\n  on, ja siis iga päeva temperatuur eraldi. Loe tsükliga kokku, mitu päeva oli\n  alla 0 kraadi, ja prindi see arv.\n\n  sisend 1  iga päeva temperatuur (kõigepealt mitu arvu tuleb, siis iga arv eraldi real)\n  väljund   prindi mitu päeva oli alla 0 kraadi",
+  "tests": [
+    {
+      "given": [
+        "3",
+        "-5",
+        "3",
+        "-1"
+      ],
+      "call": null,
+      "expected": [
+        {
+          "name": "viimane prinditud arv",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "given": [
+        "0"
+      ],
+      "call": null,
+      "expected": [
+        {
+          "name": "viimane prinditud arv",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "given": [
+        "1",
+        "0"
+      ],
+      "call": null,
+      "expected": [
+        {
+          "name": "viimane prinditud arv",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "given": [
+        "1",
+        "-10"
+      ],
+      "call": null,
+      "expected": [
+        {
+          "name": "viimane prinditud arv",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "given": [
+        "3",
+        "1",
+        "2",
+        "3"
+      ],
+      "call": null,
+      "expected": [
+        {
+          "name": "viimane prinditud arv",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "given": [
+        "4",
+        "-1",
+        "-2",
+        "-3",
+        "4"
+      ],
+      "call": null,
+      "expected": [
+        {
+          "name": "viimane prinditud arv",
+          "value": "3"
+        }
+      ]
+    }
+  ]
+}

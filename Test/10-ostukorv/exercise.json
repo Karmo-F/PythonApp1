@@ -1,0 +1,88 @@
+{
+  "number": 10,
+  "title": "Ostukorv",
+  "language": "Python",
+  "intro": "  Sõnastikus `prices` on poe hinnakiri: toote nimi ja hind eurodes, näiteks\n  `{\"piim\": 2, \"leib\": 3, \"juust\": 8}`. Ostukorvi pandud toodete nimed on\n  listis `cart`; sama toode võib olla mitu korda. Kirjuta funktsioon\n  `cart_total`, millel on kaks parameetrit: `prices` ja `cart`. Funktsioon\n  käib `for` tsükliga `cart` läbi ja liidab hinnad kokku. Kui toodet\n  hinnakirjas pole, jäetakse see vahele. Kui summa on üle 100 euro, tehakse 10\n  eurot allahindlust. Siis tagastab ta summa. Sõnastikku ennast ära muuda.\n  Testid kutsuvad funktsiooni ise välja, aga proovimiseks võid seda ka ise\n  teha.\n\n  prices                    hinnakiri: toode → hind eurodes (sõnastik: nimi → arv)\n  cart                      ostukorvi toodete nimed (stringide list)\n  cart_total(prices, cart)  funktsioon, mille sa kirjutad, tagastab summa, mida tuleb maksta (väljund)",
+  "tests": [
+    {
+      "given": [],
+      "call": "cart_total({\"piim\": 2, \"leib\": 3, \"juust\": 8}, [\"piim\", \"leib\", \"piim\"])",
+      "expected": [
+        {
+          "name": null,
+          "value": "7"
+        }
+      ]
+    },
+    {
+      "given": [],
+      "call": "cart_total({\"piim\": 2}, [])",
+      "expected": [
+        {
+          "name": null,
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "given": [],
+      "call": "cart_total({\"piim\": 2}, [\"kala\"])",
+      "expected": [
+        {
+          "name": null,
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "given": [],
+      "call": "cart_total({\"piim\": 2, \"leib\": 3}, [\"leib\", \"kala\", \"piim\"])",
+      "expected": [
+        {
+          "name": null,
+          "value": "5"
+        }
+      ]
+    },
+    {
+      "given": [],
+      "call": "cart_total({\"teler\": 300}, [\"teler\"])",
+      "expected": [
+        {
+          "name": null,
+          "value": "290"
+        }
+      ]
+    },
+    {
+      "given": [],
+      "call": "cart_total({\"kingad\": 100}, [\"kingad\"])",
+      "expected": [
+        {
+          "name": null,
+          "value": "100"
+        }
+      ]
+    },
+    {
+      "given": [],
+      "call": "cart_total({\"kingad\": 100, \"sokid\": 1}, [\"kingad\", \"sokid\"])",
+      "expected": [
+        {
+          "name": null,
+          "value": "91"
+        }
+      ]
+    },
+    {
+      "given": [],
+      "call": "cart_total({}, [\"piim\", \"leib\"])",
+      "expected": [
+        {
+          "name": null,
+          "value": "0"
+        }
+      ]
+    }
+  ]
+}

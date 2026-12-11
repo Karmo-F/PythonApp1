@@ -1,0 +1,80 @@
+{
+  "number": 2,
+  "title": "Bussipilet",
+  "language": "Python",
+  "intro": "  Bussipileti hind oleneb vanusest. Alla 7-aastased sõidavad tasuta (0 eurot).\n  Kuni 19-aastased ja 63-aastased või vanemad maksavad 1 euro. Kõik teised\n  maksavad 2 eurot. Küsi kasutajalt vanus ja prindi hind. Viimane arv, mille\n  programm prindib, peab olema hind.\n\n  sisend 1  sõitja vanus aastates (täisarv)\n  väljund   prindi pileti hind eurodes",
+  "tests": [
+    {
+      "given": [
+        "5"
+      ],
+      "call": null,
+      "expected": [
+        {
+          "name": "viimane prinditud arv",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "given": [
+        "15"
+      ],
+      "call": null,
+      "expected": [
+        {
+          "name": "viimane prinditud arv",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "given": [
+        "19"
+      ],
+      "call": null,
+      "expected": [
+        {
+          "name": "viimane prinditud arv",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "given": [
+        "20"
+      ],
+      "call": null,
+      "expected": [
+        {
+          "name": "viimane prinditud arv",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "given": [
+        "62"
+      ],
+      "call": null,
+      "expected": [
+        {
+          "name": "viimane prinditud arv",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "given": [
+        "70"
+      ],
+      "call": null,
+      "expected": [
+        {
+          "name": "viimane prinditud arv",
+          "value": "1"
+        }
+      ]
+    }
+  ]
+}

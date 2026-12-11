@@ -1,0 +1,58 @@
+{
+  "number": 6,
+  "title": "Negatiivsed arvud",
+  "language": "Python",
+  "intro": "  Funktsioon `count_negative` peaks lugema kokku, mitu arvu on `numbers` seas\n  negatiivsed (alla 0). Selles on üks viga, mille pärast kood ei käivitu, ja\n  üks viga, mille pärast vastus tuleb vale.\n\n  Vigane kood on juba sinu failis. Paranda see nii, et testid läheksid läbi.\n\n  numbers                  täisarvud (arvude list)\n  count_negative(numbers)  tagastab, mitu arvu on alla 0 (väljund)",
+  "tests": [
+    {
+      "given": [],
+      "call": "count_negative([-1, 2, -3])",
+      "expected": [
+        {
+          "name": null,
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "given": [],
+      "call": "count_negative([])",
+      "expected": [
+        {
+          "name": null,
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "given": [],
+      "call": "count_negative([1, 2])",
+      "expected": [
+        {
+          "name": null,
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "given": [],
+      "call": "count_negative([-5])",
+      "expected": [
+        {
+          "name": null,
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "given": [],
+      "call": "count_negative([0, -1])",
+      "expected": [
+        {
+          "name": null,
+          "value": "1"
+        }
+      ]
+    }
+  ]
+}

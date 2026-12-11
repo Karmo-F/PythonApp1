@@ -1,0 +1,88 @@
+{
+  "number": 11,
+  "title": "Järeltulijad",
+  "language": "Python",
+  "intro": "  Sugupuu on sõnastik `family`, kus iga inimese nime juures on tema laste\n  nimed, näiteks `{\"Mari\": [\"Jaan\"], \"Jaan\": []}`. Igal inimesel on sõnastikus\n  oma rida, ka siis, kui tal lapsi pole. Lastel võivad olla omakorda lapsed,\n  ükskõik mitu põlve. Kirjuta funktsioon `descendants`, millel on kaks\n  parameetrit: `family` ja `name`. Funktsioon tagastab, mitu järeltulijat\n  inimesel `name` on: lapsed, lapselapsed, lapselapselapsed ja nii edasi.\n  Vihje: iga lapse järeltulijad saad, kui kutsud `descendants` selle lapse\n  nimega välja. Sõnastikku ennast ära muuda. Testid kutsuvad funktsiooni ise\n  välja, aga proovimiseks võid seda ka ise teha.\n\n  family                     sugupuu: nimi → laste nimed (sõnastik: nimi → nimede list)\n  name                       inimese nimi (string)\n  descendants(family, name)  funktsioon, mille sa kirjutad, tagastab järeltulijate arvu (väljund)",
+  "tests": [
+    {
+      "given": [],
+      "call": "descendants({\"Mari\": [\"Jaan\"], \"Jaan\": []}, \"Mari\")",
+      "expected": [
+        {
+          "name": null,
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "given": [],
+      "call": "descendants({\"Ants\": []}, \"Ants\")",
+      "expected": [
+        {
+          "name": null,
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "given": [],
+      "call": "descendants({\"Liis\": [\"Kati\", \"Mati\", \"Tiit\"], \"Kati\": [], \"Mati\": [], \"Tiit\": []}, \"Liis\")",
+      "expected": [
+        {
+          "name": null,
+          "value": "3"
+        }
+      ]
+    },
+    {
+      "given": [],
+      "call": "descendants({\"Helgi\": [\"Ene\"], \"Ene\": [\"Kai\", \"Rein\"], \"Kai\": [], \"Rein\": []}, \"Helgi\")",
+      "expected": [
+        {
+          "name": null,
+          "value": "3"
+        }
+      ]
+    },
+    {
+      "given": [],
+      "call": "descendants({\"Helgi\": [\"Ene\"], \"Ene\": [\"Kai\", \"Rein\"], \"Kai\": [], \"Rein\": []}, \"Ene\")",
+      "expected": [
+        {
+          "name": null,
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "given": [],
+      "call": "descendants({\"Juhan\": [\"Peeter\"], \"Peeter\": [\"Toomas\"], \"Toomas\": [\"Mart\"], \"Mart\": []}, \"Juhan\")",
+      "expected": [
+        {
+          "name": null,
+          "value": "3"
+        }
+      ]
+    },
+    {
+      "given": [],
+      "call": "descendants({\"Juhan\": [\"Peeter\"], \"Peeter\": [\"Toomas\"], \"Toomas\": [\"Mart\"], \"Mart\": []}, \"Toomas\")",
+      "expected": [
+        {
+          "name": null,
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "given": [],
+      "call": "descendants({\"Aino\": [\"Ott\", \"Pille\", \"Rasmus\"], \"Ott\": [\"Uku\"], \"Uku\": [], \"Pille\": [], \"Rasmus\": [\"Siim\", \"Tõnu\"], \"Siim\": [], \"Tõnu\": []}, \"Aino\")",
+      "expected": [
+        {
+          "name": null,
+          "value": "6"
+        }
+      ]
+    }
+  ]
+}

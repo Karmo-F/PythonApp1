@@ -1,0 +1,68 @@
+{
+  "number": 1,
+  "title": "Saatmistasu",
+  "language": "Python",
+  "intro": "  E-pood lisab tellimusele 5 eurot saatmistasu, kui tellimus on alla 50 euro.\n  Küsi kasutajalt tellimuse summa. Kui see on alla 50, liida sellele 5. Prindi\n  summa, mida tuleb maksta.\n\n  sisend 1  tellimuse summa eurodes (täisarv)\n  väljund   prindi summa, mida tuleb maksta",
+  "tests": [
+    {
+      "given": [
+        "30"
+      ],
+      "call": null,
+      "expected": [
+        {
+          "name": "viimane prinditud arv",
+          "value": "35"
+        }
+      ]
+    },
+    {
+      "given": [
+        "50"
+      ],
+      "call": null,
+      "expected": [
+        {
+          "name": "viimane prinditud arv",
+          "value": "50"
+        }
+      ]
+    },
+    {
+      "given": [
+        "49"
+      ],
+      "call": null,
+      "expected": [
+        {
+          "name": "viimane prinditud arv",
+          "value": "54"
+        }
+      ]
+    },
+    {
+      "given": [
+        "120"
+      ],
+      "call": null,
+      "expected": [
+        {
+          "name": "viimane prinditud arv",
+          "value": "120"
+        }
+      ]
+    },
+    {
+      "given": [
+        "0"
+      ],
+      "call": null,
+      "expected": [
+        {
+          "name": "viimane prinditud arv",
+          "value": "5"
+        }
+      ]
+    }
+  ]
+}

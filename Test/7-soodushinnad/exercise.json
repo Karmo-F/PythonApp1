@@ -1,0 +1,58 @@
+{
+  "number": 7,
+  "title": "Soodushinnad",
+  "language": "Python",
+  "intro": "  Poes on soodusmüük: iga toode on 3 eurot odavam, aga ükski hind ei lähe alla\n  0. Kirjuta funktsioon `discounted`, millel on üks parameeter `prices`.\n  Funktsioon teeb uue listi, kus on iga toote uus hind, samas järjekorras. Kui\n  hind läheks alla 0, pane 0. Uus list on sama pikk kui `prices`. Siis\n  tagastab ta uue listi. Testid kutsuvad funktsiooni ise välja, aga\n  proovimiseks võid seda ka ise teha. Näiteks `discounted([10, 2])` peab andma\n  `[7, 0]`.\n\n  prices              hinnad eurodes (arvude list)\n  discounted(prices)  funktsioon, mille sa kirjutad, tagastab uued hinnad (väljund)",
+  "tests": [
+    {
+      "given": [],
+      "call": "discounted([10, 3, 1])",
+      "expected": [
+        {
+          "name": null,
+          "value": "[7, 0, 0]"
+        }
+      ]
+    },
+    {
+      "given": [],
+      "call": "discounted([])",
+      "expected": [
+        {
+          "name": null,
+          "value": "[]"
+        }
+      ]
+    },
+    {
+      "given": [],
+      "call": "discounted([5])",
+      "expected": [
+        {
+          "name": null,
+          "value": "[2]"
+        }
+      ]
+    },
+    {
+      "given": [],
+      "call": "discounted([100, 50])",
+      "expected": [
+        {
+          "name": null,
+          "value": "[97, 47]"
+        }
+      ]
+    },
+    {
+      "given": [],
+      "call": "discounted([0, 4])",
+      "expected": [
+        {
+          "name": null,
+          "value": "[0, 1]"
+        }
+      ]
+    }
+  ]
+}

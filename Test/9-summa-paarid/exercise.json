@@ -1,0 +1,88 @@
+{
+  "number": 9,
+  "title": "Summa paarid",
+  "language": "Python",
+  "intro": "  Kirjuta funktsioon `count_pairs`, millel on kaks parameetrit: `numbers` ja\n  `target_sum`. Funktsioon loeb kokku, mitu arvupaari annab kokku\n  `target_sum`. Paari moodustavad kaks arvu eri kohtadelt ja iga paari\n  loetakse üks kord. Kasuta tsüklit tsükli sees. Testid kutsuvad funktsiooni\n  ise välja, aga proovimiseks võid seda ka ise teha. Näiteks\n  `count_pairs([1, 2, 3, 4], 5)` peab andma 2 (1 + 4 ja 2 + 3).\n\n  numbers\n      täisarvud (arvude list)\n  target_sum\n      summa, mida paar peab andma (arv)\n  count_pairs(numbers, target_sum)\n      funktsioon, mille sa kirjutad, tagastab paaride arvu (väljund)",
+  "tests": [
+    {
+      "given": [],
+      "call": "count_pairs([1, 2, 3, 4], 5)",
+      "expected": [
+        {
+          "name": null,
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "given": [],
+      "call": "count_pairs([], 5)",
+      "expected": [
+        {
+          "name": null,
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "given": [],
+      "call": "count_pairs([5], 5)",
+      "expected": [
+        {
+          "name": null,
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "given": [],
+      "call": "count_pairs([2, 2, 2], 4)",
+      "expected": [
+        {
+          "name": null,
+          "value": "3"
+        }
+      ]
+    },
+    {
+      "given": [],
+      "call": "count_pairs([1, 1], 3)",
+      "expected": [
+        {
+          "name": null,
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "given": [],
+      "call": "count_pairs([0, 5, 5, 0], 5)",
+      "expected": [
+        {
+          "name": null,
+          "value": "4"
+        }
+      ]
+    },
+    {
+      "given": [],
+      "call": "count_pairs([-1, 6, 3, 2], 5)",
+      "expected": [
+        {
+          "name": null,
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "given": [],
+      "call": "count_pairs([10, 20, 30], 100)",
+      "expected": [
+        {
+          "name": null,
+          "value": "0"
+        }
+      ]
+    }
+  ]
+}

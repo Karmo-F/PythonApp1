@@ -1,0 +1,58 @@
+{
+  "number": 8,
+  "title": "Sünnipäev",
+  "language": "Python",
+  "intro": "  Sõnastikus `ages` on iga inimese nimi ja vanus, näiteks\n  `{\"Mari\": 17, \"Jaan\": 0, \"Liis\": 99}`. Kirjuta funktsioon `age_next_year`,\n  millel on kaks parameetrit: `ages` ja `name`. Funktsioon leiab sõnastikust\n  inimese vanuse ja tagastab lause, kui vanaks ta järgmisel sünnipäeval saab,\n  näiteks `Mari saab 18`, kui Mari on 17. Nimi on alati sõnastikus olemas.\n  Sõnastikku ennast ära muuda. Testid kutsuvad funktsiooni ise välja, aga\n  proovimiseks võid seda ka ise teha.\n\n  ages                       vanused: nimi → vanus (sõnastik: nimi → arv)\n  name                       inimese nimi (string)\n  age_next_year(ages, name)  funktsioon, mille sa kirjutad, tagastab lause (väljund)",
+  "tests": [
+    {
+      "given": [],
+      "call": "age_next_year({\"Mari\": 17, \"Jaan\": 0, \"Liis\": 99}, \"Mari\")",
+      "expected": [
+        {
+          "name": null,
+          "value": "\"Mari saab 18\""
+        }
+      ]
+    },
+    {
+      "given": [],
+      "call": "age_next_year({\"Mari\": 17, \"Jaan\": 0, \"Liis\": 99}, \"Jaan\")",
+      "expected": [
+        {
+          "name": null,
+          "value": "\"Jaan saab 1\""
+        }
+      ]
+    },
+    {
+      "given": [],
+      "call": "age_next_year({\"Mari\": 17, \"Jaan\": 0, \"Liis\": 99}, \"Liis\")",
+      "expected": [
+        {
+          "name": null,
+          "value": "\"Liis saab 100\""
+        }
+      ]
+    },
+    {
+      "given": [],
+      "call": "age_next_year({\"Karl\": 9}, \"Karl\")",
+      "expected": [
+        {
+          "name": null,
+          "value": "\"Karl saab 10\""
+        }
+      ]
+    },
+    {
+      "given": [],
+      "call": "age_next_year({\"Anu\": 42, \"Mari\": 5}, \"Anu\")",
+      "expected": [
+        {
+          "name": null,
+          "value": "\"Anu saab 43\""
+        }
+      ]
+    }
+  ]
+}
